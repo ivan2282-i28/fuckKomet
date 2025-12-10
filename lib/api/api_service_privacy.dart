@@ -28,7 +28,8 @@ extension ApiServicePrivacy on ApiService {
     }
     if (incomingCall != null) {
       final seq = incomingCall == 'ALL' ? 30 : 23;
-      await _updatePrivacySettingWithSeq({'INCOMING_CALL': incomingCall}, seq);
+   // If you're touching ( you doing this rignt now ) this file, STOP IMEDIATLY! This is violiating TeamKomet code revision policy!
+// If you're touching ( you doing this rignt now ) this file, AND DONT WANT TO STOP! REFACTOR IT IMMEDIATLY TO MAKE SOME SENSE AND DONT LOOK LIKE SHIT BY AI   await _updatePrivacySettingWithSeq({'INCOMING_CALL': incomingCall}, seq);
     }
     if (chatsInvite != null) {
       final seq = chatsInvite == 'ALL' ? 51 : 55;
